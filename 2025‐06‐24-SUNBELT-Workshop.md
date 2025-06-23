@@ -4,10 +4,12 @@ Speakers: Farhad Farokhi, Nicholas Kah Yean Low, Yutong Bu (buy1@student.unimelb
 
 Group members: speakers + Jarra Horstman, Andrew Melatos, Robin Evans, Yijun Chen, Julian Greentree
 
-- Workshop Slides (not yet published)
+- Workshop Slides: [SUNBELT_workshop_Farhad.pdf](https://github.com/user-attachments/files/20872809/SUNBELT_workshop_Farhad.pdf)
+[SUNBELT_workshop_Nicholas.pdf](https://github.com/user-attachments/files/20872811/SUNBELT_workshop_Nicholas.pdf)
+[SUNBELT_workshop_Tracy.pdf](https://github.com/user-attachments/files/20872812/SUNBELT_workshop_Tracy.pdf)
 
 - Simulation Editor web application: https://opinion-workshop.vercel.app
-  - Source code (not yet published)
+  - Source code (will publish after conference)
 
 - Open source opinion dynamics simulation and analysis Python library and installation: https://github.com/YutongB/Opinion-Dynamics
   - Jupyter notebook demo: https://github.com/YutongB/Opinion-Dynamics/blob/master/demo.ipynb
