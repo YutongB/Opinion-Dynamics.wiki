@@ -23,3 +23,5 @@ Group members: speakers + Jarra Horstman, Andrew Melatos, Robin Evans, Yijun Che
 3. "Discerning media bias within a network of political allies and opponents: Disruption by partisans", Yutong Bu, Andrew Melatos. [Physica A](https://www.sciencedirect.com/science/article/abs/pii/S0378437123005137) [arXiv](https://arxiv.org/abs/2307.16359)
 
 4. "Discerning media bias within a network of political allies: an analytic condition for disruption by partisans", Jarra Horstman, Andrew Melatos, Farhad Farokhi. [Physica A](https://www.sciencedirect.com/science/article/abs/pii/S0378437125003310) [arXiv](https://arxiv.org/abs/2505.06959)
+
+5. "How trust networks shape students' opinions about the proficiency of artificially intelligent assistants", Yutong Bu, Andrew Melatos, Robin Evans. [arXiv](https://arxiv.org/abs/2506.19655)
