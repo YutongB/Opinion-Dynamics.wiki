@@ -5,6 +5,10 @@ Speakers: Farhad Farokhi, Nicholas Kah Yean Low, Yutong Bu (buy1@student.unimelb
 Group members: speakers + Jarra Horstman, Andrew Melatos, Robin Evans, Yijun Chen, Julian Greentree
 
 - Workshop Slides:
+[Farhad_asnac2025_workshop.pdf](https://github.com/user-attachments/files/23758071/Farhad_asnac2025_workshop.pdf)
+[Nicholas_asnac2025_workshop.pdf](https://github.com/user-attachments/files/23758072/Nicholas_asnac2025_workshop.pdf)
+[Tracy_asnac2025_workshop.pdf](https://github.com/user-attachments/files/23758073/Tracy_asnac2025_workshop.pdf)
+
 
 - Simulation Editor web application: https://opinion-workshop.vercel.app
 
